@@ -1,0 +1,121 @@
+product_name,unit,current_stock,week,sales_qty
+Beras Pulen Desa 5 kg,karung,35,1,20
+Beras Pulen Desa 5 kg,karung,35,2,16
+Beras Pulen Desa 5 kg,karung,35,3,17
+Beras Pulen Desa 5 kg,karung,35,4,18
+Beras Pulen Desa 5 kg,karung,35,5,18
+Beras Pulen Desa 5 kg,karung,35,6,20
+Beras Pulen Desa 5 kg,karung,35,7,18
+Beras Pulen Desa 5 kg,karung,35,8,20
+Beras Pulen Desa 5 kg,karung,35,9,20
+Beras Pulen Desa 5 kg,karung,35,10,19
+Beras Pulen Desa 5 kg,karung,35,11,18
+Beras Pulen Desa 5 kg,karung,35,12,22
+Minyak Goreng Sawit 2 L,pouch,40,1,21
+Minyak Goreng Sawit 2 L,pouch,40,2,20
+Minyak Goreng Sawit 2 L,pouch,40,3,17
+Minyak Goreng Sawit 2 L,pouch,40,4,18
+Minyak Goreng Sawit 2 L,pouch,40,5,23
+Minyak Goreng Sawit 2 L,pouch,40,6,18
+Minyak Goreng Sawit 2 L,pouch,40,7,20
+Minyak Goreng Sawit 2 L,pouch,40,8,21
+Minyak Goreng Sawit 2 L,pouch,40,9,25
+Minyak Goreng Sawit 2 L,pouch,40,10,20
+Minyak Goreng Sawit 2 L,pouch,40,11,22
+Minyak Goreng Sawit 2 L,pouch,40,12,24
+Gula Pasir Lokal 1 kg,bungkus,50,1,27
+Gula Pasir Lokal 1 kg,bungkus,50,2,21
+Gula Pasir Lokal 1 kg,bungkus,50,3,21
+Gula Pasir Lokal 1 kg,bungkus,50,4,20
+Gula Pasir Lokal 1 kg,bungkus,50,5,24
+Gula Pasir Lokal 1 kg,bungkus,50,6,24
+Gula Pasir Lokal 1 kg,bungkus,50,7,23
+Gula Pasir Lokal 1 kg,bungkus,50,8,26
+Gula Pasir Lokal 1 kg,bungkus,50,9,26
+Gula Pasir Lokal 1 kg,bungkus,50,10,23
+Gula Pasir Lokal 1 kg,bungkus,50,11,22
+Gula Pasir Lokal 1 kg,bungkus,50,12,23
+Telur Ayam Negeri 1 kg,kg,25,1,15
+Telur Ayam Negeri 1 kg,kg,25,2,14
+Telur Ayam Negeri 1 kg,kg,25,3,13
+Telur Ayam Negeri 1 kg,kg,25,4,16
+Telur Ayam Negeri 1 kg,kg,25,5,18
+Telur Ayam Negeri 1 kg,kg,25,6,18
+Telur Ayam Negeri 1 kg,kg,25,7,16
+Telur Ayam Negeri 1 kg,kg,25,8,17
+Telur Ayam Negeri 1 kg,kg,25,9,22
+Telur Ayam Negeri 1 kg,kg,25,10,20
+Telur Ayam Negeri 1 kg,kg,25,11,17
+Telur Ayam Negeri 1 kg,kg,25,12,19
+Tepung Terigu Serbaguna 1 kg,bungkus,30,1,14
+Tepung Terigu Serbaguna 1 kg,bungkus,30,2,11
+Tepung Terigu Serbaguna 1 kg,bungkus,30,3,11
+Tepung Terigu Serbaguna 1 kg,bungkus,30,4,11
+Tepung Terigu Serbaguna 1 kg,bungkus,30,5,16
+Tepung Terigu Serbaguna 1 kg,bungkus,30,6,14
+Tepung Terigu Serbaguna 1 kg,bungkus,30,7,13
+Tepung Terigu Serbaguna 1 kg,bungkus,30,8,14
+Tepung Terigu Serbaguna 1 kg,bungkus,30,9,15
+Tepung Terigu Serbaguna 1 kg,bungkus,30,10,14
+Tepung Terigu Serbaguna 1 kg,bungkus,30,11,12
+Tepung Terigu Serbaguna 1 kg,bungkus,30,12,13
+Garam Beryodium 500 g,bungkus,60,1,18
+Garam Beryodium 500 g,bungkus,60,2,15
+Garam Beryodium 500 g,bungkus,60,3,14
+Garam Beryodium 500 g,bungkus,60,4,16
+Garam Beryodium 500 g,bungkus,60,5,18
+Garam Beryodium 500 g,bungkus,60,6,16
+Garam Beryodium 500 g,bungkus,60,7,15
+Garam Beryodium 500 g,bungkus,60,8,15
+Garam Beryodium 500 g,bungkus,60,9,16
+Garam Beryodium 500 g,bungkus,60,10,16
+Garam Beryodium 500 g,bungkus,60,11,14
+Garam Beryodium 500 g,bungkus,60,12,16
+Kecap Manis Kedelai 520 ml,botol,24,1,12
+Kecap Manis Kedelai 520 ml,botol,24,2,10
+Kecap Manis Kedelai 520 ml,botol,24,3,9
+Kecap Manis Kedelai 520 ml,botol,24,4,10
+Kecap Manis Kedelai 520 ml,botol,24,5,12
+Kecap Manis Kedelai 520 ml,botol,24,6,12
+Kecap Manis Kedelai 520 ml,botol,24,7,11
+Kecap Manis Kedelai 520 ml,botol,24,8,13
+Kecap Manis Kedelai 520 ml,botol,24,9,15
+Kecap Manis Kedelai 520 ml,botol,24,10,12
+Kecap Manis Kedelai 520 ml,botol,24,11,13
+Kecap Manis Kedelai 520 ml,botol,24,12,12
+Mie Instan Goreng (Isi 5),pak,45,1,20
+Mie Instan Goreng (Isi 5),pak,45,2,18
+Mie Instan Goreng (Isi 5),pak,45,3,20
+Mie Instan Goreng (Isi 5),pak,45,4,21
+Mie Instan Goreng (Isi 5),pak,45,5,23
+Mie Instan Goreng (Isi 5),pak,45,6,22
+Mie Instan Goreng (Isi 5),pak,45,7,19
+Mie Instan Goreng (Isi 5),pak,45,8,24
+Mie Instan Goreng (Isi 5),pak,45,9,27
+Mie Instan Goreng (Isi 5),pak,45,10,23
+Mie Instan Goreng (Isi 5),pak,45,11,21
+Mie Instan Goreng (Isi 5),pak,45,12,26
+Susu Kental Manis 370 g,kaleng,32,1,14
+Susu Kental Manis 370 g,kaleng,32,2,12
+Susu Kental Manis 370 g,kaleng,32,3,11
+Susu Kental Manis 370 g,kaleng,32,4,15
+Susu Kental Manis 370 g,kaleng,32,5,17
+Susu Kental Manis 370 g,kaleng,32,6,15
+Susu Kental Manis 370 g,kaleng,32,7,12
+Susu Kental Manis 370 g,kaleng,32,8,16
+Susu Kental Manis 370 g,kaleng,32,9,18
+Susu Kental Manis 370 g,kaleng,32,10,16
+Susu Kental Manis 370 g,kaleng,32,11,14
+Susu Kental Manis 370 g,kaleng,32,12,14
+Kopi Robusta Desa 200 g,bungkus,20,1,11
+Kopi Robusta Desa 200 g,bungkus,20,2,12
+Kopi Robusta Desa 200 g,bungkus,20,3,11
+Kopi Robusta Desa 200 g,bungkus,20,4,11
+Kopi Robusta Desa 200 g,bungkus,20,5,14
+Kopi Robusta Desa 200 g,bungkus,20,6,13
+Kopi Robusta Desa 200 g,bungkus,20,7,11
+Kopi Robusta Desa 200 g,bungkus,20,8,15
+Kopi Robusta Desa 200 g,bungkus,20,9,17
+Kopi Robusta Desa 200 g,bungkus,20,10,15
+Kopi Robusta Desa 200 g,bungkus,20,11,13
+Kopi Robusta Desa 200 g,bungkus,20,12,15
