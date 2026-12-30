@@ -5,6 +5,7 @@ import { useAuth } from '../contexts/AuthContext';
 import { formatDate, formatRupiah } from '../lib/format';
 import type { Expense, Product, Profile, Saving, SavingType } from '../types/database';
 import { LoadingState, StatusAlert } from '../components/StateViews';
+import { StockForecastPanel } from '../components/StockForecastPanel';
 
 export function AdminPage() {
   const { user } = useAuth();
@@ -13,6 +14,7 @@ export function AdminPage() {
   const [expenses, setExpenses] = useState<Expense[]>([]);
   const [recentSavings, setRecentSavings] = useState<Saving[]>([]);
   const [loading, setLoading] = useState(true);
+  const [activeTab, setActiveTab] = useState<'kelola' | 'prediksi'>('kelola');
   const [alert, setAlert] = useState<{ type: 'success' | 'error'; message: string } | null>(null);
 
   const [editingId, setEditingId] = useState<string | null>(null);
@@ -188,14 +190,46 @@ export function AdminPage() {
 
   return (
     <div className="space-y-6">
-      <div>
-        <h1 className="text-2xl font-bold text-slate-900">Kelola Koperasi</h1>
-        <p className="text-sm text-slate-600">
-          Kelola produk sembako, catat simpanan anggota, dan catat pengeluaran operasional.
-        </p>
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <div>
+          <h1 className="text-2xl font-bold text-slate-900">Kelola Koperasi</h1>
+          <p className="text-sm text-slate-600">
+            Kelola produk sembako, simpanan, pengeluaran, serta prediksi stok ML.
+          </p>
+        </div>
+
+        <div className="flex rounded-lg border border-slate-200 bg-white p-1">
+          <button
+            type="button"
+            onClick={() => setActiveTab('kelola')}
+            className={`rounded-md px-3.5 py-1.5 text-sm font-semibold transition-colors ${
+              activeTab === 'kelola'
+                ? 'bg-[#B91C1C] text-white'
+                : 'text-slate-600 hover:text-slate-900'
+            }`}
+          >
+            Operasional
+          </button>
+          <button
+            type="button"
+            onClick={() => setActiveTab('prediksi')}
+            className={`rounded-md px-3.5 py-1.5 text-sm font-semibold transition-colors ${
+              activeTab === 'prediksi'
+                ? 'bg-[#B91C1C] text-white'
+                : 'text-slate-600 hover:text-slate-900'
+            }`}
+          >
+            Prediksi Stok (ML)
+          </button>
+        </div>
       </div>
 
       {alert && <StatusAlert type={alert.type} message={alert.message} onClose={() => setAlert(null)} />}
+
+      {activeTab === 'prediksi' ? (
+        <StockForecastPanel products={products} />
+      ) : (
+        <>
 
       <section className="rounded-xl border border-slate-200 bg-white p-5">
         <h2 className="mb-4 text-base font-bold text-slate-900">
@@ -450,6 +484,8 @@ export function AdminPage() {
           )}
         </section>
       </div>
+        </>
+      )}
     </div>
   );
 }
