@@ -1,0 +1,51 @@
+Slide 1 — Cover
+
+Topik: Implementasi Asta Cita 6 lewat Koperasi Desa Merah Putih (KDKMP) + prototipe web KopDes Kita.
+Fokus: Menggabungkan kajian peluang/tantangan kebijakan dengan solusi pencatatan digital.
+
+Slide 2 — Latar Belakang & Asta Cita 6
+
+Kemiskinan desa masih lebih tinggi dari kota (10,67% vs 6,34%, BPS Maret 2026).
+Pemerintah menargetkan 80.000 KDKMP (Inpres 9/2025) untuk wujudkan Asta Cita 6: membangun ekonomi dari desa.
+Masalah utama: koperasi tidak cukup dinilai dari jumlah gedungnya, tapi dari transaksi dan manfaat ke warga.
+
+Slide 3 — Capaian Implementasi (Des 2026)
+
+Dari 32.000 unit fisik yang selesai dibangun, baru 13.489 koperasi (42,2%) yang tercatat bertransaksi.
+Artinya: ada celah antara pembangunan fisik dan aktivitas usaha—di sinilah pencatatan transaksi digital dibutuhkan.
+
+Slide 4 — 4 Peluang Utama KDKMP
+
+Rantai pasok lebih pendek: harga sembako lebih adil bagi warga.
+Offtaker panen: koperasi beli langsung hasil tani agar posisi tawar petani naik.
+Akses layanan & kerja lokal: buka layanan ekonomi dan serap tenaga kerja di desa.
+
+Slide 5 — 5 Tantangan & Risiko
+
+Fisik siap belum tentu usaha jalan; risiko fiskal karena 58,03% Dana Desa 2026 terserap ke KDKMP (PMK 7/2026).
+Tantangan lain: SDM/akuntansi pengurus, potensi gesekan dengan BUMDes/UMKM, dan anggota yang pasif.
+
+Slide 6 — Solusi Web App "KopDes Kita"
+
+Prototipe web berbasis React + Tailwind + Supabase untuk menjawab masalah tata kelola dari paper.
+Punya dua peran (anggota & pengurus) dengan keamanan RLS dan pemrosesan transaksi di database.
+
+Slide 7 — Alur Layanan Anggota
+
+Beranda: lihat ringkasan angka koperasi.
+Sembako: cari & pesan kebutuhan pokok (otomatis tolak jika melebihi stok).
+Panen & Simpanan: ajukan jual hasil panen dan pantau tabungan pokok, wajib, sukarela.
+
+Slide 8 — Panel Pengurus & Laporan Terbuka
+
+Pengurus kelola produk, setujui/tolak panen, serta catat simpanan & pengeluaran.
+Aturan akuntansi transparan: simpanan anggota tidak dihitung pemasukan; panen yang diterima otomatis jadi pengeluaran.
+
+Slide 9 — 7 Dimensi Indikator Evaluasi
+
+Evaluasi KDKMP harus memisahkan output (gedung), outcome (transaksi, harga, serapan panen), dan impact (pendapatan & kemiskinan warga).
+
+Slide 10 — Kesimpulan & Rekomendasi
+
+KDKMP berpeluang besar dorong pemerataan ekonomi desa, asalkan dikelola profesional, bermitra dengan BUMDes/UMKM, dan laporannya terbuka.
+KopDes Kita hadir sebagai contoh nyata pencatatan koperasi yang transparan dan mudah dipakai warga.
